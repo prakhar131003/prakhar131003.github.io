@@ -4,7 +4,6 @@
    2. Scroll-reveal for cards
    3. Scroll-spy: shifts the sky tint + nav highlight per panel
    4. Night / Day toggle (choice remembered in localStorage)
-   5. Footer year
    All heavy movement is disabled for prefers-reduced-motion.
    ============================================================ */
 (function () {
@@ -13,10 +12,6 @@
   var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   document.documentElement.classList.add("js");
-
-  /* ---------- Footer year ---------- */
-  var yearEl = document.getElementById("year");
-  if (yearEl) yearEl.textContent = new Date().getFullYear();
 
   /* ---------- Scroll reveal ---------- */
   if ("IntersectionObserver" in window && !reducedMotion) {

@@ -750,16 +750,6 @@ html.day .tags li {
 html.day .project-tagline { color: #0369a1; }
 html.day .project-columns h4 { color: #0369a1; }
 
-/* ---------- Footer ---------- */
-footer {
-  position: relative;
-  z-index: 1;
-  text-align: center;
-  color: var(--muted);
-  font-size: 0.9rem;
-  padding: 26px 20px 40px;
-}
-
 /* ---------- Scroll reveal (only hidden when JS is on) ---------- */
 .js .reveal {
   opacity: 0;
